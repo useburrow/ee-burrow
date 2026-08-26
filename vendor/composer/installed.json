@@ -4,10 +4,16 @@
             "name": "useburrow/sdk-php",
             "version": "0.9.10",
             "version_normalized": "0.9.10.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/useburrow/sdk-php.git",
+                "reference": "195a7f48417a673ef253daa533d8ba3a8db11c61"
+            },
             "dist": {
-                "type": "path",
-                "url": "/Volumes/external/Dropbox/www/private-sites/craft-5/vendor/useburrow/sdk-php",
-                "reference": "5c0beae793877a41d5a84a50e8245160e0ed4c79"
+                "type": "zip",
+                "url": "https://api.github.com/repos/useburrow/sdk-php/zipball/195a7f48417a673ef253daa533d8ba3a8db11c61",
+                "reference": "195a7f48417a673ef253daa533d8ba3a8db11c61",
+                "shasum": ""
             },
             "require": {
                 "php": "^8.2"
@@ -15,6 +21,7 @@
             "require-dev": {
                 "phpunit/phpunit": "^11.0"
             },
+            "time": "2026-07-31T01:25:37+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -22,16 +29,7 @@
                     "Burrow\\Sdk\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Burrow\\Sdk\\Tests\\": "tests/"
-                }
-            },
-            "scripts": {
-                "test": [
-                    "phpunit"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -53,10 +51,6 @@
             "support": {
                 "issues": "https://github.com/useburrow/sdk-php/issues",
                 "source": "https://github.com/useburrow/sdk-php"
-            },
-            "transport-options": {
-                "symlink": false,
-                "relative": false
             },
             "install-path": "../useburrow/sdk-php"
         }

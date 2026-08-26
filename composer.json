@@ -12,15 +12,6 @@
             "Burrow\\Addons\\Burrow\\": ""
         }
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "/Volumes/external/Dropbox/www/private-sites/craft-5/vendor/useburrow/sdk-php",
-            "options": {
-                "symlink": false
-            }
-        }
-    ],
     "config": {
         "sort-packages": true
     }
