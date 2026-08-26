@@ -1,0 +1,78 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "02eeb137fd1b903645b1f67134ed4c79",
+    "packages": [
+        {
+            "name": "useburrow/sdk-php",
+            "version": "0.9.10",
+            "dist": {
+                "type": "path",
+                "url": "/Volumes/external/Dropbox/www/private-sites/craft-5/vendor/useburrow/sdk-php",
+                "reference": "5c0beae793877a41d5a84a50e8245160e0ed4c79"
+            },
+            "require": {
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^11.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Burrow\\Sdk\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Burrow\\Sdk\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Burrow",
+                    "homepage": "https://useburrow.com"
+                }
+            ],
+            "description": "Burrow PHP SDK for plugin integrations.",
+            "homepage": "https://github.com/useburrow/sdk-php",
+            "keywords": [
+                "burrow",
+                "events",
+                "php",
+                "plugins",
+                "sdk"
+            ],
+            "support": {
+                "issues": "https://github.com/useburrow/sdk-php/issues",
+                "source": "https://github.com/useburrow/sdk-php"
+            },
+            "transport-options": {
+                "symlink": false,
+                "relative": false
+            }
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.2"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

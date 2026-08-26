@@ -1,0 +1,27 @@
+{
+    "name": "useburrow/ee-burrow",
+    "description": "Burrow event ingestion for ExpressionEngine 7",
+    "type": "ee-add-on",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "useburrow/sdk-php": "^0.9.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "Burrow\\Addons\\Burrow\\": ""
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "/Volumes/external/Dropbox/www/private-sites/craft-5/vendor/useburrow/sdk-php",
+            "options": {
+                "symlink": false
+            }
+        }
+    ],
+    "config": {
+        "sort-packages": true
+    }
+}
