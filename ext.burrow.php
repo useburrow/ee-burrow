@@ -197,14 +197,14 @@ class Burrow_ext extends Installer
         $now = time();
         $bridge = Addon::queueBridge();
 
-        if ($this->shouldRunJob($systemJobs, 'snapshotLastRunAt', 86400)) {
+        // Craft-parity: weekly snapshot. Stamp queuedAt when enqueued; lastRunAt only after publish succeeds.
+        // queuedAt gate prevents flooding BoldMinded Queue when the worker has not drained yet.
+        if ($this->shouldQueueSystemJob($systemJobs, 'snapshotLastRunAt', 'snapshotQueuedAt', 7 * 24 * 3600, 1800)) {
             if ($bridge->push(PublishSystemSnapshotJob::class, [])) {
                 $systemJobs['snapshotQueuedAt'] = gmdate('c', $now);
             } elseif (!Addon::snapshot()->wasPublishedRecently($runtimeState)) {
                 Addon::snapshot()->publishSnapshot($runtimeState);
-                $systemJobs['snapshotLastRunAt'] = gmdate('c', $now);
-                $systemJobs['snapshotQueuedAt'] = '';
-                $systemJobs['snapshotLastError'] = '';
+                $systemJobs = $this->reloadSystemJobs($systemJobs);
             }
         }
 
